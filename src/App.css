@@ -1,0 +1,298 @@
+/* ===== Main Page ===== */
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* ===== Main Container ===== */
+
+div {
+  box-sizing: border-box;
+}
+
+/* ===== Heading ===== */
+
+h1 {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: #f8fafc;
+}
+
+/* ===== Search Input ===== */
+
+input[type="text"] {
+  display: block;
+  width: 60%;
+  max-width: 600px;
+  margin: 0 auto 15px;
+
+  padding: 14px 18px;
+  border: 2px solid #334155;
+  border-radius: 12px;
+
+  background: #1e293b;
+  color: white;
+  font-size: 16px;
+
+  outline: none;
+  transition: 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.3);
+}
+
+input[type="text"]::placeholder {
+  color: #94a3b8;
+}
+
+/* ===== Search Button ===== */
+
+button {
+  display: block;
+  margin: 0 auto 35px;
+
+  padding: 12px 28px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #38bdf8;
+  color: #082f49;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0ea5e9;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(14, 165, 233, 0.3);
+}
+
+/* ===== Movie Grid ===== */
+
+.movie-grid {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto 50px;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+/* ===== Movie Card ===== */
+
+.movie-card {
+  background: #1e293b;
+
+  border: 1px solid #334155;
+  border-radius: 16px;
+
+  padding: 15px;
+
+  text-align: center;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+
+  transition: 0.3s;
+}
+
+.movie-card:hover {
+  transform: translateY(-8px);
+
+  border-color: #38bdf8;
+
+  box-shadow: 0 15px 35px rgba(56, 189, 248, 0.2);
+}
+
+/* ===== Movie Image ===== */
+
+.movie-card img {
+  width: 100%;
+  height: 300px;
+
+  object-fit: cover;
+
+  border-radius: 12px;
+
+  display: block;
+}
+
+/* ===== Movie Name ===== */
+
+.movie-card h2 {
+  font-size: 20px;
+
+  margin: 15px 5px 10px;
+
+  color: #f8fafc;
+}
+
+.movie-card a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.movie-card a:hover h2 {
+  color: #38bdf8;
+}
+
+/* ===== Rating ===== */
+
+.movie-card p {
+  margin: 8px 0;
+
+  color: #fbbf24;
+
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/* ===== Loading / Error ===== */
+
+h2 {
+  text-align: center;
+}
+
+p {
+  text-align: center;
+}
+
+/* ===== Mobile Responsive ===== */
+
+@media (max-width: 600px) {
+
+  h1 {
+    font-size: 25px;
+    margin-top: 25px;
+  }
+
+  input[type="text"] {
+    width: 80%;
+  }
+
+  .movie-grid {
+    width: 90%;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .movie-card {
+    padding: 10px;
+  }
+
+  .movie-card img {
+    height: 230px;
+  }
+
+  .movie-card h2 {
+    font-size: 16px;
+  }
+}
+/* ===== Navbar ===== */
+
+.navbar {
+  width: 100%;
+  min-height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 7%;
+
+  box-sizing: border-box;
+
+  background: #111827;
+
+  border-bottom: 1px solid #334155;
+
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* ===== Logo ===== */
+
+.logo {
+  margin: 0;
+
+  color: #38bdf8;
+
+  font-size: 20px;
+  
+
+  letter-spacing: 1px;
+}
+
+/* ===== Navigation Links ===== */
+
+.nav-links {
+  
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #e2e8f0;
+
+  text-decoration: none;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  padding: 10px 15px;
+
+  border-radius: 8px;
+
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: white;
+
+  background: #0ea5e9;
+
+  transform: translateY(-2px);
+}
+
+/* ===== Mobile ===== */
+
+@media (max-width: 600px) {
+
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .logo {
+    font-size: 19px;
+  }
+
+  .nav-links {
+    gap: 5px;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+    padding: 8px 10px;
+  }
+}
